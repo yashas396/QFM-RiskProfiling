@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command:*)",
+      "Bash(mkdir:*)",
+      "Bash(find:*)",
+      "Bash(npm install)",
+      "Bash(git add:*)"
+    ]
+  }
+}
